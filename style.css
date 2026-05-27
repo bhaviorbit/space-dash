@@ -1,0 +1,63 @@
+body{
+background-color: black;
+color: white;
+font-family: Arial;
+text-align: center;
+padding: 20px;
+}
+
+
+h1{
+color: cyan;
+font-size: 50px;
+}
+
+
+h2{
+color: orange;
+}
+
+
+img{
+width: 500px;
+border-radius: 20px;
+margin-top: 20px;
+}
+
+
+.planet-container{
+display: flex;
+justify-content: center;
+gap: 20px;
+flex-wrap: wrap;
+margin-top: 30px;
+}
+
+
+.planet-card{
+background-color: #111;
+padding: 20px;
+border-radius: 20px;
+width: 200px;
+box-shadow: 0px 0px 10px cyan;
+}
+
+
+a{
+color: cyan;
+font-size: 20px;
+text-decoration: none;
+}
+
+
+a:hover{
+color: orange;
+}
+
+
+#news{
+margin-top: 20px;
+width: 80%;
+margin-left: auto;
+margin-right: auto;
+}
